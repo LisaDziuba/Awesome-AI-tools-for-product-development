@@ -124,6 +124,7 @@ This AI tools list should help you on every stage of product development: from w
 * [Mentioned](https://mentioned.ai) - Influencer outreach & link building on auto-pilot. We scan your content to identify people and companies you've mentioned, then, send email campaigns to let them know. Free trial available.
 * [Writey AI](https://writey.ai) - Changing the way content is created. Create content faster with artificial intelligence. Most advanced language A.I. First true free plagiarism A.I with original and researched content. No free trial or subscription option available.
 * [Topicmojo](https://topicmojo.com) - Topic Mojo is an AI tool for content research.
+* [toprank](https://github.com/nowork-studio/toprank) - Open-source Claude Code plugin providing 9 SEO and Google Ads skills — connects Google Search Console, PageSpeed Insights, and Google Ads API. Ships fixes directly from the terminal: meta tag rewrites, JSON-LD schema markup, keyword bid adjustments, and content pushes to WordPress/Strapi/Contentful/Ghost. MIT license. Free.
 
 
 ## Legal Assistant for making things serious
