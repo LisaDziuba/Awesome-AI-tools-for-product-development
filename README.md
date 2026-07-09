@@ -32,6 +32,7 @@ This AI tools list should help you on every stage of product development: from w
 - [BlackBox AI](https://www.useblackbox.io/) - BlackBox AI is an AI-powered coding assistant so you can code 10x faster. It enables you to turn any question into code and features like extract code from any video and code autocompletion. Code Assistant. Free trial available.
 - [WhatTheDiff](https://whatthediff.ai) - Your AI-powered code review assistant. Save costly developer time by automating pull request summaries. Open a pull request and get a summary of the changes in seconds. Instantly understand the implications of small pull requests and get a huge headstart on big ones. Code Assistant. No free trial or free subscription option.
 - [Mutable](https://mutable.ai) - Build fast with production quality using AI. Code Assistant. Free trial available.
+- [BidSharp](https://bidsharp.io/) - AI-powered proposal intelligence platform with automated critiques, risk scanners, and pricing calculators.
 
 
 ## Coding Automation & Coding Assistants
