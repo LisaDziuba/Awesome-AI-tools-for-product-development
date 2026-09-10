@@ -97,6 +97,7 @@ This AI tools list should help you on every stage of product development: from w
 * [Copy.ai](https://copy.ai) - Get great copy that sells. Copy.ai is an AI-powered copywriter that generates high-quality copy for your business. Get started for free, no credit card required! Marketing simplified! Free subscription option available.
 * [CopyMonkey](https://copymonkey.ai/) - CopyMonkey generates and optimizes Amazon listings in seconds. AI helps place all of the important keywords in your Amazon listing to get you ranking organically on the first page. Free trial.
 * [Copypage](https://www.copypage.online/) - AI content generator where you can generate blogs, resumes, emails, sales copies, digital ad copies, startup ideas, questions, and answers. Freemium.
+* [ResumeAI](https://withresumeai.com/) - Free ATS checker (3/day anonymous, 10/day free account) and AI resume builder; State of ATS 2026 (738 employers, Workday 37.9%). Freemium.
 * [Copysmith](https://copysmith.ai/) - The chosen AI Copywriting Software for eCommerce teams & agencies. Generate more revenue than ever before. Sign up for your free trial today. Free trial.
 * [Cowriter](https://cowriter.org/) - Tired of staring at a blank screen? Meet your AI copywriter that can create inspiring creative content. Yes.
 * [Creator AI](https://www.creaitor.ai/) - Creaitor helps you write content in a more powerful, emotionally expressive way. Free trial.
